@@ -1,0 +1,13 @@
+﻿{
+  "min_relevance": 0.35,
+  "max_arxiv_results": 20,
+  "decay_days": 180,
+  "sources": {
+    "arxiv_cs_lg": true,
+    "arxiv_cs_ai": true,
+    "acm_facct": true,
+    "nist_airc": true,
+    "eu_ai_act": true,
+    "fairlearn_releases": true
+  }
+}
